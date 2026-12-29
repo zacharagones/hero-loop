@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>hero-loop example</title>
+  <script src="../hero-loop.js" defer></script>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; }
+    .hero { position: relative; height: 100vh; min-height: 560px; overflow: hidden; background: #111; }
+    .hero hero-loop { position: absolute; inset: 0; }
+    .hero .copy { position: relative; z-index: 1; max-width: 520px; padding: 18vh 6vw 0; color: #fff; }
+    .hero h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; margin: 0 0 16px; }
+    .hero p { font-size: 18px; line-height: 1.5; opacity: .85; margin: 0; }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <!-- Free loop by Edgeloop (https://edgeloop.studio). Swap src for your own loop folder. -->
+    <hero-loop src="https://edgeloop.studio/loops/a04-cell-stream/mono/"></hero-loop>
+    <div class="copy">
+      <h1>Your headline here</h1>
+      <p>The loop plays behind your text, pauses off-screen and shows a still image to visitors who prefer reduced motion.</p>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "hero-loop",
+  "version": "1.0.0",
+  "description": "A 5 KB web component for looping video backgrounds in a website hero section: poster first, AV1 with H.264 fallback, portrait file on phones, pauses off-screen, respects reduced motion, transparent video.",
+  "main": "hero-loop.js",
+  "types": "hero-loop.d.ts",
+  "files": ["hero-loop.js", "hero-loop.d.ts"],
+  "keywords": ["web-component", "custom-element", "hero-section", "video-background", "background-video", "av1", "transparent-video", "landing-page"],
+  "homepage": "https://edgeloop.studio/?ref=github",
+  "repository": { "type": "git", "url": "https://github.com/zacharagones/hero-loop.git" },
+  "license": "MIT"
+}
